@@ -47,17 +47,12 @@
 <h2 align="center">GitHub activity</h2>
 <p align="center">
   <img
+    width=75%
     src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=matolks&theme=github_dark"
     alt="Vincent's GitHub profile details"
   />
 </p>
-<p align="center">
-  <img
-    width="98%"
-    src="https://github-readme-activity-graph.vercel.app/graph?username=matolks&theme=github-compact&hide_border=true&area=true"
-    alt="Vincent's GitHub contribution activity graph"
-  />
-</p>
+
 
 <p align="center">
   <picture>
