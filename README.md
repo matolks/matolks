@@ -5,10 +5,6 @@
   for real operational workflows.
 </p>
 
-<p align="center">
-  TypeScript · Python · React · SQL · APIs · relational databases
-</p>
-
 <br />
 
 <h2 align="center">Tech stack</h2>
@@ -48,9 +44,15 @@
 
 <br />
 
-<br />
-
 <h2 align="center">GitHub activity</h2>
+
+<p align="center">
+  <img
+    width="98%"
+    src="https://github-readme-activity-graph.vercel.app/graph?username=matolks&theme=github-compact&hide_border=true&area=true"
+    alt="Vincent's GitHub contribution activity graph"
+  />
+</p>
 
 <p align="center">
   <picture>
@@ -63,32 +65,12 @@
       srcset="https://raw.githubusercontent.com/matolks/matolks/output/github-snake.svg"
     />
     <img
-      alt="Snake animation moving across Vincent's GitHub contributions"
+      width="98%"
+      alt="Animated snake crossing Vincent's GitHub contribution grid"
       src="https://raw.githubusercontent.com/matolks/matolks/output/github-snake.svg"
     />
   </picture>
 </p>
-
-<details>
-  <summary><strong>More GitHub activity</strong></summary>
-
-  <br />
-
-  <p align="center">
-    <img
-      src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=matolks&theme=github_dark"
-      alt="Vincent's GitHub profile details"
-    />
-  </p>
-
-  <p align="center">
-    <img
-      width="98%"
-      src="https://github-readme-activity-graph.vercel.app/graph?username=matolks&theme=github-compact&hide_border=true&area=true"
-      alt="Vincent's GitHub contribution activity graph"
-    />
-  </p>
-</details>
 
 <br />
 
@@ -96,9 +78,15 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/vincematolka">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
+    <img
+      src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"
+      alt="Connect on LinkedIn"
+    />
   </a>
   <a href="mailto:vmatolka@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Send an email" />
+    <img
+      src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"
+      alt="Send an email"
+    />
   </a>
 </p>
